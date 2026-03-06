@@ -1,0 +1,51 @@
+[project]
+name = "coin-pred"
+version = "0.1.0"
+description = "Solana-first memecoin prediction system"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx",
+    "websockets",
+    "solana",
+    "solders",
+    "anchorpy",
+    "pandas",
+    "numpy",
+    "scikit-learn",
+    "xgboost",
+    "lightgbm",
+    "torch",
+    "polars",
+    "orjson",
+    "pydantic",
+    "structlog",
+    "python-dotenv",
+    "aiohttp",
+    "base58",
+    "pytz>=2026.1.post1",
+    "matplotlib>=3.10.8",
+    "tqdm>=4.67.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+    "ipython",
+    "jupyter",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

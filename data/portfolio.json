@@ -1,0 +1,15 @@
+{
+  "updated_at": "2026-03-06T04:58:56.732024+00:00",
+  "balance_usd": 496.35,
+  "open_positions": 0,
+  "unrealized_pnl": 0,
+  "total_equity": 496.35,
+  "total_trades": 3,
+  "wins": 1,
+  "losses": 2,
+  "win_rate": 33.3,
+  "total_realized_pnl": -3.65,
+  "total_scanned": 31,
+  "total_gems_found": 6,
+  "positions": []
+}
